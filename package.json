@@ -1,0 +1,10 @@
+{
+  "name": "noteme",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "NoteMe — Ghi chú cá nhân, việc nhà, đi chơi và chống quên lời hứa",
+  "scripts": {
+    "start": "node server.mjs"
+  }
+}

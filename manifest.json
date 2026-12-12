@@ -1,0 +1,19 @@
+{
+  "name": "NoteMe — Nhớ mọi việc, giữ trọn lời hứa",
+  "short_name": "NoteMe",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#eef1f6",
+  "theme_color": "#4f46e5",
+  "description": "Ghi chú nhanh việc cá nhân, việc nhà, đi chơi và nhắc lời hứa để không bao giờ quên.",
+  "icons": [
+    {
+      "src": "icon.svg?v=1",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
